@@ -1,0 +1,8 @@
+tau 27/50 K 32 sym w2 solver cadical195 info(a,thr,#cl,size) [((2, 1, 1, 1, 1, 1, 1), 1, 896, 7), ((3, 3, 2, 2, 1, 1, 1), 2, 26880, 9)] vars 4192 clauses 36001
+RESULT UNSAT time 74.7s
+tau 27/50 K 32 sym w1 solver kissat404 info(a,thr,#cl,size) [((2, 1, 1, 1, 1, 1, 1), 1, 896, 7), ((3, 3, 2, 2, 1, 1, 1), 2, 26880, 9)] vars 4192 clauses 36000
+RESULT UNSAT time 80.2s
+tau 27/50 K 32 sym none solver cadical195 info(a,thr,#cl,size) [((2, 1, 1, 1, 1, 1, 1), 1, 896, 7), ((3, 3, 2, 2, 1, 1, 1), 2, 26880, 9)] vars 4192 clauses 35999
+RESULT UNSAT time 147.4s
+w1 cadical153 RESULT UNSAT 92.1s
+proof lines 2803992
